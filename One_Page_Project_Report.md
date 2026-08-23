@@ -4,8 +4,8 @@
 **Startup Investment Advisor Agent**
 
 ## Team / Participant
-[Your Name / Team Name Here]
-Programme: [BBA / BCA / MBA / MCA]
+A.Harsha Vardhan
+Programme: MBA
 
 ## Problem Statement
 Early-stage investors often struggle to evaluate startup pitches quickly
