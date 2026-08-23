@@ -1,6 +1,6 @@
 # Declaration of Originality
 
-I/We declare that:
+I declare that:
 
 1. This project, **Startup Investment Advisor Agent**, submitted for the
    "Build an AI Agent" competition organized by Vignan's Centre for
@@ -33,10 +33,10 @@ I/We declare that:
 
 ---
 
-**Name(s):** ___________________________
+**Name(s):** Harsha Vardhan Angalakuduru
 
-**Programme:** ___________________________
+**Programme:** Master of Business Administration (IT)
 
-**Date:** ___________________________
+**Date:** 23.08.2026
 
-**Signature:** ___________________________
+**Signature:** A.Harsha Vardhan
