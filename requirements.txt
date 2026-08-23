@@ -1,0 +1,7 @@
+streamlit==1.38.0
+openai>=1.40.0
+yfinance==0.2.43
+requests==2.32.3
+python-dotenv==1.0.1
+fpdf2==2.7.9
+pandas>=2.2.2

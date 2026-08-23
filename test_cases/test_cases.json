@@ -1,0 +1,134 @@
+[
+  {
+    "test_case": "Case 1: Strong Healthy Startup",
+    "input": {
+      "name": "TechFlow AI",
+      "sector": "technology",
+      "valuation": "$1,500,000",
+      "monthly_revenue": "$50,000",
+      "burn_rate": "$20,000",
+      "funds_raised_or_asked": "$400,000",
+      "sales_trend": "Revenue growing rapidly, up 35% month over month"
+    },
+    "decision_output": {
+      "final_score": 78.3,
+      "category": "Strong Buy",
+      "requires_human_approval": true,
+      "scoring_breakdown": {
+        "ai_analysis_points": 38.3,
+        "market_trend_points": 20,
+        "news_sentiment_points": 20,
+        "red_flag_penalty": 0
+      },
+      "rule_check_results": {
+        "valuation_ratio": 2.5,
+        "runway_months": 20.0,
+        "sales_direction": "Growing",
+        "red_flags": [],
+        "notes": []
+      }
+    }
+  },
+  {
+    "test_case": "Case 2: Average Startup, Mixed Signals",
+    "input": {
+      "name": "QuickMeal",
+      "sector": "e-commerce",
+      "valuation": "$2,000,000",
+      "monthly_revenue": "$20,000",
+      "burn_rate": "$15,000",
+      "funds_raised_or_asked": "$300,000",
+      "sales_trend": "Revenue growing steadily"
+    },
+    "decision_output": {
+      "final_score": 34.2,
+      "category": "Pass",
+      "requires_human_approval": false,
+      "scoring_breakdown": {
+        "ai_analysis_points": 14.2,
+        "market_trend_points": 10,
+        "news_sentiment_points": 10,
+        "red_flag_penalty": 0
+      },
+      "rule_check_results": {
+        "valuation_ratio": 8.3,
+        "runway_months": 20.0,
+        "sales_direction": "Growing",
+        "red_flags": [],
+        "notes": []
+      }
+    }
+  },
+  {
+    "test_case": "Case 3: Overvalued + Declining Sales (Red Flag Override)",
+    "input": {
+      "name": "RiskyCo",
+      "sector": "fintech",
+      "valuation": "$10,000,000",
+      "monthly_revenue": "$10,000",
+      "burn_rate": "$50,000",
+      "funds_raised_or_asked": "$100,000",
+      "sales_trend": "Sales have been declining for the past two quarters"
+    },
+    "decision_output": {
+      "final_score": 37.5,
+      "category": "Pass",
+      "requires_human_approval": false,
+      "scoring_breakdown": {
+        "ai_analysis_points": 42.5,
+        "market_trend_points": 20,
+        "news_sentiment_points": 20,
+        "red_flag_penalty": -45
+      },
+      "rule_check_results": {
+        "valuation_ratio": 83.3,
+        "runway_months": 2.0,
+        "sales_direction": "Declining",
+        "red_flags": [
+          "Valuation is 83.3x annual revenue (threshold: 15x) -- overvaluation risk",
+          "Estimated runway is only 2.0 months (threshold: 6 months) -- funding risk",
+          "Sales trend description indicates declining revenue"
+        ],
+        "notes": []
+      }
+    }
+  },
+  {
+    "test_case": "Case 4: Data Source Failures (Graceful Degradation)",
+    "input": {
+      "name": "UnknownStartup",
+      "sector": "space tech",
+      "valuation": "$5,000,000",
+      "monthly_revenue": "$5,000",
+      "burn_rate": "$30,000",
+      "funds_raised_or_asked": "$150,000",
+      "sales_trend": "unclear"
+    },
+    "decision_output": {
+      "final_score": 0,
+      "category": "Pass",
+      "requires_human_approval": false,
+      "scoring_breakdown": {
+        "ai_analysis_points": 0,
+        "market_trend_points": 0,
+        "news_sentiment_points": 0,
+        "red_flag_penalty": -30
+      },
+      "rule_check_results": {
+        "valuation_ratio": 83.3,
+        "runway_months": 5.0,
+        "sales_direction": "Unclear",
+        "red_flags": [
+          "Valuation is 83.3x annual revenue (threshold: 15x) -- overvaluation risk",
+          "Estimated runway is only 5.0 months (threshold: 6 months) -- funding risk"
+        ],
+        "notes": [
+          "Sales trend direction unclear from description",
+          "AI pitch analysis unavailable -- scored as 0 points",
+          "Market data unavailable -- scored as 0 points",
+          "News data unavailable -- scored as 0 points"
+        ]
+      }
+    }
+  }
+]
